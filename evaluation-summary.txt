@@ -1,0 +1,9 @@
+{
+  "corpus_documents": 286,
+  "chunks": 5612,
+  "questions": 50,
+  "metric": "expected source in top 1 / top 5, not answer correctness",
+  "backend": "local hashed TF-IDF + BM25, FAISS"
+}
+baseline {'top1': 0.64, 'top5': 0.88, 'seconds': 1.164}
+tuned {'top1': 0.74, 'top5': 0.96, 'seconds': 3.407}

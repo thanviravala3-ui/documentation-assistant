@@ -1,0 +1,1323 @@
+{
+  "corpus_documents": 286,
+  "chunks": 5612,
+  "questions": 50,
+  "metric": "expected source in top 1 / top 5, not answer correctness",
+  "backend": "local hashed TF-IDF + BM25, FAISS",
+  "modes": {
+    "baseline": {
+      "top1": 0.64,
+      "top5": 0.88,
+      "seconds": 1.164,
+      "cases": [
+        {
+          "question": "How do I parse a JSON document from a string with json.loads?",
+          "expected": "json",
+          "retrieved": [
+            "json",
+            "email.parser",
+            "plistlib",
+            "pyexpat",
+            "tomllib"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I serialize Python objects to JSON with custom encoders?",
+          "expected": "json",
+          "retrieved": [
+            "json",
+            "pickle",
+            "argparse",
+            "asyncio-eventloop",
+            "asyncio-policy"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "Which library supports reading rows from CSV files using DictReader?",
+          "expected": "csv",
+          "retrieved": [
+            "readline",
+            "configparser",
+            "csv",
+            "dbm",
+            "filesys"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How do I configure the delimiter in csv.writer?",
+          "expected": "csv",
+          "retrieved": [
+            "csv",
+            "asyncio-eventloop",
+            "asyncio-runner",
+            "asyncio-stream",
+            "asyncio-task"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I manage filesystem paths using Path objects?",
+          "expected": "pathlib",
+          "retrieved": [
+            "pathlib",
+            "asyncio-eventloop",
+            "configparser",
+            "exceptions",
+            "filesys"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How does pathlib Path.glob find files matching wildcards?",
+          "expected": "pathlib",
+          "retrieved": [
+            "glob",
+            "pathlib",
+            "filesys",
+            "os.path",
+            "compileall"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How should I define a class with automatically generated init and repr?",
+          "expected": "dataclasses",
+          "retrieved": [
+            "dataclasses",
+            "argparse",
+            "collections.abc",
+            "importlib",
+            "urllib.request"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can dataclasses replace create a modified copy?",
+          "expected": "dataclasses",
+          "retrieved": [
+            "copy",
+            "inspect",
+            "tarfile",
+            "curses",
+            "dataclasses"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I use asyncio.gather to run coroutines concurrently?",
+          "expected": "asyncio-task",
+          "retrieved": [
+            "asyncio-api-index",
+            "asyncio-queue",
+            "asyncio-task",
+            "asyncio",
+            "asyncio-dev"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "What is the difference between asyncio timeout and wait_for?",
+          "expected": "asyncio-task",
+          "retrieved": [
+            "asyncio-api-index",
+            "asyncio-eventloop",
+            "asyncio-queue",
+            "asyncio-subprocess",
+            "asyncio-sync"
+          ],
+          "hit1": false,
+          "hit5": false
+        },
+        {
+          "question": "How can I create a thread pool with concurrent.futures?",
+          "expected": "concurrent.futures",
+          "retrieved": [
+            "asyncio-llapi-index",
+            "asyncio-eventloop",
+            "asyncio-task",
+            "concurrent.futures",
+            "multiprocessing"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How do I get the result of an asynchronous Future?",
+          "expected": "concurrent.futures",
+          "retrieved": [
+            "asyncio-future",
+            "asyncio-eventloop",
+            "asyncio-llapi-index",
+            "asyncio-task",
+            "concurrent.futures"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I run a child command with subprocess.run and capture stdout?",
+          "expected": "subprocess",
+          "retrieved": [
+            "subprocess",
+            "asyncio-subprocess",
+            "imaplib",
+            "os",
+            "test"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I set a timeout for an external program?",
+          "expected": "subprocess",
+          "retrieved": [
+            "signal",
+            "socketserver",
+            "test",
+            "__main__",
+            "_thread"
+          ],
+          "hit1": false,
+          "hit5": false
+        },
+        {
+          "question": "What regular expression function returns an iterator of matches?",
+          "expected": "re",
+          "retrieved": [
+            "glob",
+            "re",
+            "compileall",
+            "configparser",
+            "fnmatch"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I use named capturing groups in a regular expression?",
+          "expected": "re",
+          "retrieved": [
+            "string",
+            "re",
+            "locale",
+            "argparse",
+            "ast"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I make a temporary directory that is automatically cleaned up?",
+          "expected": "tempfile",
+          "retrieved": [
+            "tarfile",
+            "argparse",
+            "importlib.resources",
+            "optparse",
+            "os"
+          ],
+          "hit1": false,
+          "hit5": false
+        },
+        {
+          "question": "How can I create a named temporary file?",
+          "expected": "tempfile",
+          "retrieved": [
+            "tempfile",
+            "test",
+            "compileall",
+            "configparser",
+            "doctest"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "Which module lets me hash a string using SHA256?",
+          "expected": "hashlib",
+          "retrieved": [
+            "hashlib",
+            "socket",
+            "binascii",
+            "configparser",
+            "dataclasses"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I derive a cryptographic key using pbkdf2_hmac?",
+          "expected": "hashlib",
+          "retrieved": [
+            "hashlib",
+            "os",
+            "ssl",
+            "abc",
+            "ast"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I calculate a median or sample standard deviation?",
+          "expected": "statistics",
+          "retrieved": [
+            "statistics",
+            "timeit",
+            "ftplib",
+            "modulefinder",
+            "random"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "Which function gives the most frequent value in sample data?",
+          "expected": "statistics",
+          "retrieved": [
+            "statistics",
+            "asyncio-protocol",
+            "binascii",
+            "bz2",
+            "concurrent.futures"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How does functools.lru_cache memoize a function?",
+          "expected": "functools",
+          "retrieved": [
+            "functools",
+            "collections",
+            "fnmatch",
+            "itertools",
+            "asyncio-eventloop"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I convert a comparison function to a sorting key?",
+          "expected": "functools",
+          "retrieved": [
+            "stdtypes",
+            "functions",
+            "bisect",
+            "collections",
+            "datetime"
+          ],
+          "hit1": false,
+          "hit5": false
+        },
+        {
+          "question": "How can I count occurrences of elements using Counter?",
+          "expected": "collections",
+          "retrieved": [
+            "array",
+            "collections",
+            "heapq",
+            "stdtypes",
+            "unittest"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "What is a deque and how can I append on both ends?",
+          "expected": "collections",
+          "retrieved": [
+            "collections",
+            "contextlib",
+            "datetime",
+            "dis",
+            "doctest"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I combine iterables using itertools.chain?",
+          "expected": "itertools",
+          "retrieved": [
+            "functions",
+            "heapq",
+            "itertools",
+            "collections",
+            "math"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I generate combinations without replacement?",
+          "expected": "itertools",
+          "retrieved": [
+            "random",
+            "ast",
+            "codecs",
+            "gzip",
+            "html.entities"
+          ],
+          "hit1": false,
+          "hit5": false
+        },
+        {
+          "question": "How do I handle command line flags using argparse?",
+          "expected": "argparse",
+          "retrieved": [
+            "argparse",
+            "collections",
+            "devmode",
+            "doctest",
+            "getopt"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I configure argparse subcommands?",
+          "expected": "argparse",
+          "retrieved": [
+            "argparse",
+            "allos",
+            "asyncio-eventloop",
+            "asyncio-runner",
+            "collections"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I use a context manager to redirect standard output?",
+          "expected": "contextlib",
+          "retrieved": [
+            "contextlib",
+            "fileinput",
+            "asyncio-protocol",
+            "asyncio-subprocess",
+            "asyncio-task"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I manage multiple context managers with ExitStack?",
+          "expected": "contextlib",
+          "retrieved": [
+            "contextlib",
+            "contextvars",
+            "unittest.mock-examples",
+            "ast",
+            "asyncio-api-index"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I create and operate on a SQLite database connection?",
+          "expected": "sqlite3",
+          "retrieved": [
+            "sqlite3",
+            "asyncio",
+            "asyncio-api-index",
+            "asyncio-eventloop",
+            "asyncio-llapi-index"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How should I use parameters in sqlite3 queries?",
+          "expected": "sqlite3",
+          "retrieved": [
+            "sqlite3",
+            "urllib.parse",
+            "argparse",
+            "asyncio-eventloop",
+            "asyncio-subprocess"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I make a ZIP archive with ZipFile?",
+          "expected": "zipfile",
+          "retrieved": [
+            "zipapp",
+            "zipfile",
+            "shutil",
+            "tarfile",
+            "__main__"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How do I inspect zip archive membership using namelist?",
+          "expected": "zipfile",
+          "retrieved": [
+            "zipfile",
+            "__main__",
+            "shutil",
+            "stdtypes",
+            "sys_path_init"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I use datetime timezone-aware objects?",
+          "expected": "datetime",
+          "retrieved": [
+            "datetime",
+            "plistlib",
+            "email.headerregistry",
+            "email.utils",
+            "sqlite3"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I parse formatted dates using strptime?",
+          "expected": "datetime",
+          "retrieved": [
+            "datetime",
+            "time",
+            "ast",
+            "email.parser",
+            "html.parser"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I preserve decimal precision with Decimal?",
+          "expected": "decimal",
+          "retrieved": [
+            "decimal",
+            "functions",
+            "json",
+            "numeric",
+            "os"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I choose a rounding mode for decimal operations?",
+          "expected": "decimal",
+          "retrieved": [
+            "decimal",
+            "ast",
+            "curses",
+            "devmode",
+            "fractions"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "What is the heapq heappush operation?",
+          "expected": "heapq",
+          "retrieved": [
+            "heapq",
+            "ast",
+            "asyncio-dev",
+            "asyncio-eventloop",
+            "asyncio-exceptions"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I find the largest n elements with a heap?",
+          "expected": "heapq",
+          "retrieved": [
+            "heapq",
+            "bisect",
+            "difflib",
+            "random",
+            "resource"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I configure logging handlers and formatters?",
+          "expected": "logging",
+          "retrieved": [
+            "logging.config",
+            "logging",
+            "logging.handlers",
+            "allos",
+            "asyncio-dev"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I log exception tracebacks from an except block?",
+          "expected": "logging",
+          "retrieved": [
+            "asyncio-task",
+            "contextlib",
+            "ast",
+            "dis",
+            "pdb"
+          ],
+          "hit1": false,
+          "hit5": false
+        },
+        {
+          "question": "How do I discover and run Python unittest tests?",
+          "expected": "unittest",
+          "retrieved": [
+            "unittest",
+            "doctest",
+            "test",
+            "tracemalloc",
+            "unittest.mock-examples"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I use the assertRaises context manager?",
+          "expected": "unittest",
+          "retrieved": [
+            "unittest",
+            "ast",
+            "asyncio-api-index",
+            "asyncio-eventloop",
+            "asyncio-runner"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I perform binary search with bisect_left?",
+          "expected": "bisect",
+          "retrieved": [
+            "bisect",
+            "codecs",
+            "dis",
+            "fcntl",
+            "functions"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I maintain a sorted list with insort?",
+          "expected": "bisect",
+          "retrieved": [
+            "bisect",
+            "argparse",
+            "codecs",
+            "collections",
+            "dbm"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I parse a URL into components using urlsplit?",
+          "expected": "urllib.parse",
+          "retrieved": [
+            "urllib.parse",
+            "asyncio-stream",
+            "argparse",
+            "ast",
+            "configparser"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I encode query parameters for a URL using urlencode?",
+          "expected": "urllib.parse",
+          "retrieved": [
+            "urllib.parse",
+            "urllib.request",
+            "asyncio-stream",
+            "array",
+            "base64"
+          ],
+          "hit1": true,
+          "hit5": true
+        }
+      ]
+    },
+    "tuned": {
+      "top1": 0.74,
+      "top5": 0.96,
+      "seconds": 3.407,
+      "cases": [
+        {
+          "question": "How do I parse a JSON document from a string with json.loads?",
+          "expected": "json",
+          "retrieved": [
+            "json",
+            "urllib.parse",
+            "string",
+            "xml.dom.minidom",
+            "xml.etree.elementtree"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I serialize Python objects to JSON with custom encoders?",
+          "expected": "json",
+          "retrieved": [
+            "json",
+            "email.encoders",
+            "pickle",
+            "email.mime",
+            "codecs"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "Which library supports reading rows from CSV files using DictReader?",
+          "expected": "csv",
+          "retrieved": [
+            "csv",
+            "readline",
+            "filesys",
+            "zlib",
+            "plistlib"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I configure the delimiter in csv.writer?",
+          "expected": "csv",
+          "retrieved": [
+            "csv",
+            "collections",
+            "contextvars",
+            "string",
+            "asyncio-stream"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I manage filesystem paths using Path objects?",
+          "expected": "pathlib",
+          "retrieved": [
+            "os.path",
+            "pathlib",
+            "sys_path_init",
+            "venv",
+            "os"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How does pathlib Path.glob find files matching wildcards?",
+          "expected": "pathlib",
+          "retrieved": [
+            "glob",
+            "pathlib",
+            "fnmatch",
+            "os.path",
+            "filesys"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How should I define a class with automatically generated init and repr?",
+          "expected": "dataclasses",
+          "retrieved": [
+            "dataclasses",
+            "importlib",
+            "sys_path_init",
+            "email.headerregistry",
+            "functions"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can dataclasses replace create a modified copy?",
+          "expected": "dataclasses",
+          "retrieved": [
+            "copy",
+            "dataclasses",
+            "tarfile",
+            "inspect",
+            "pickle"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I use asyncio.gather to run coroutines concurrently?",
+          "expected": "asyncio-task",
+          "retrieved": [
+            "asyncio-task",
+            "asyncio-api-index",
+            "asyncio-queue",
+            "asyncio",
+            "asyncio-subprocess"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "What is the difference between asyncio timeout and wait_for?",
+          "expected": "asyncio-task",
+          "retrieved": [
+            "asyncio-api-index",
+            "asyncio-task",
+            "asyncio-queue",
+            "asyncio-sync",
+            "asyncio-subprocess"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I create a thread pool with concurrent.futures?",
+          "expected": "concurrent.futures",
+          "retrieved": [
+            "concurrent.futures",
+            "asyncio-eventloop",
+            "multiprocessing",
+            "asyncio-llapi-index",
+            "asyncio-dev"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I get the result of an asynchronous Future?",
+          "expected": "concurrent.futures",
+          "retrieved": [
+            "asyncio-future",
+            "__future__",
+            "asyncio-task",
+            "concurrent.futures",
+            "asyncio-llapi-index"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I run a child command with subprocess.run and capture stdout?",
+          "expected": "subprocess",
+          "retrieved": [
+            "subprocess",
+            "asyncio-subprocess",
+            "test",
+            "asyncio-protocol",
+            "os"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I set a timeout for an external program?",
+          "expected": "subprocess",
+          "retrieved": [
+            "socketserver",
+            "multiprocessing",
+            "signal",
+            "threading",
+            "idle"
+          ],
+          "hit1": false,
+          "hit5": false
+        },
+        {
+          "question": "What regular expression function returns an iterator of matches?",
+          "expected": "re",
+          "retrieved": [
+            "re",
+            "string",
+            "functions",
+            "unittest",
+            "glob"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I use named capturing groups in a regular expression?",
+          "expected": "re",
+          "retrieved": [
+            "string",
+            "re",
+            "locale",
+            "collections",
+            "warnings"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I make a temporary directory that is automatically cleaned up?",
+          "expected": "tempfile",
+          "retrieved": [
+            "argparse",
+            "tarfile",
+            "test",
+            "tempfile",
+            "importlib.resources"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I create a named temporary file?",
+          "expected": "tempfile",
+          "retrieved": [
+            "tempfile",
+            "test",
+            "bdb",
+            "doctest",
+            "importlib.resources"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "Which module lets me hash a string using SHA256?",
+          "expected": "hashlib",
+          "retrieved": [
+            "hashlib",
+            "string",
+            "socket",
+            "importlib.metadata",
+            "configparser"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I derive a cryptographic key using pbkdf2_hmac?",
+          "expected": "hashlib",
+          "retrieved": [
+            "hashlib",
+            "ssl",
+            "os",
+            "exceptions",
+            "random"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I calculate a median or sample standard deviation?",
+          "expected": "statistics",
+          "retrieved": [
+            "statistics",
+            "timeit",
+            "random",
+            "wave",
+            "csv"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "Which function gives the most frequent value in sample data?",
+          "expected": "statistics",
+          "retrieved": [
+            "statistics",
+            "pprint",
+            "sys",
+            "random",
+            "csv"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How does functools.lru_cache memoize a function?",
+          "expected": "functools",
+          "retrieved": [
+            "functools",
+            "fnmatch",
+            "itertools",
+            "collections",
+            "inspect"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I convert a comparison function to a sorting key?",
+          "expected": "functools",
+          "retrieved": [
+            "stdtypes",
+            "functions",
+            "heapq",
+            "functools",
+            "graphlib"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I count occurrences of elements using Counter?",
+          "expected": "collections",
+          "retrieved": [
+            "collections",
+            "heapq",
+            "stdtypes",
+            "unittest",
+            "array"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "What is a deque and how can I append on both ends?",
+          "expected": "collections",
+          "retrieved": [
+            "collections",
+            "queue",
+            "multiprocessing",
+            "email.header",
+            "warnings"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I combine iterables using itertools.chain?",
+          "expected": "itertools",
+          "retrieved": [
+            "itertools",
+            "heapq",
+            "functions",
+            "collections",
+            "math"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I generate combinations without replacement?",
+          "expected": "itertools",
+          "retrieved": [
+            "random",
+            "itertools",
+            "codecs",
+            "tarfile",
+            "string"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How do I handle command line flags using argparse?",
+          "expected": "argparse",
+          "retrieved": [
+            "argparse",
+            "getopt",
+            "msvcrt",
+            "doctest",
+            "optparse"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I configure argparse subcommands?",
+          "expected": "argparse",
+          "retrieved": [
+            "argparse",
+            "getopt",
+            "tkinter",
+            "logging.config",
+            "posix"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I use a context manager to redirect standard output?",
+          "expected": "contextlib",
+          "retrieved": [
+            "contextlib",
+            "asyncio-subprocess",
+            "fileinput",
+            "signal",
+            "unittest"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I manage multiple context managers with ExitStack?",
+          "expected": "contextlib",
+          "retrieved": [
+            "contextlib",
+            "contextvars",
+            "multiprocessing.shared_memory",
+            "tkinter.ttk",
+            "stdtypes"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I create and operate on a SQLite database connection?",
+          "expected": "sqlite3",
+          "retrieved": [
+            "sqlite3",
+            "dbm",
+            "dataclasses",
+            "winreg",
+            "asyncio-llapi-index"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How should I use parameters in sqlite3 queries?",
+          "expected": "sqlite3",
+          "retrieved": [
+            "sqlite3",
+            "urllib.parse",
+            "dbm",
+            "codecs",
+            "collections"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I make a ZIP archive with ZipFile?",
+          "expected": "zipfile",
+          "retrieved": [
+            "zipfile",
+            "zipapp",
+            "shutil",
+            "zipimport",
+            "sys_path_init"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I inspect zip archive membership using namelist?",
+          "expected": "zipfile",
+          "retrieved": [
+            "zipfile",
+            "inspect",
+            "zipimport",
+            "sys_path_init",
+            "zipapp"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I use datetime timezone-aware objects?",
+          "expected": "datetime",
+          "retrieved": [
+            "datetime",
+            "email.headerregistry",
+            "email.utils",
+            "plistlib",
+            "zoneinfo"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I parse formatted dates using strptime?",
+          "expected": "datetime",
+          "retrieved": [
+            "datetime",
+            "time",
+            "urllib.parse",
+            "ssl",
+            "email.parser"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I preserve decimal precision with Decimal?",
+          "expected": "decimal",
+          "retrieved": [
+            "decimal",
+            "string",
+            "stdtypes",
+            "numeric",
+            "json"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I choose a rounding mode for decimal operations?",
+          "expected": "decimal",
+          "retrieved": [
+            "decimal",
+            "stdtypes",
+            "sys",
+            "functions",
+            "unittest"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "What is the heapq heappush operation?",
+          "expected": "heapq",
+          "retrieved": [
+            "heapq",
+            "functools",
+            "datatypes",
+            "dis",
+            "functions"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I find the largest n elements with a heap?",
+          "expected": "heapq",
+          "retrieved": [
+            "heapq",
+            "resource",
+            "stdtypes",
+            "xml.etree.elementtree",
+            "functions"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I configure logging handlers and formatters?",
+          "expected": "logging",
+          "retrieved": [
+            "logging.handlers",
+            "logging",
+            "logging.config",
+            "allos",
+            "asyncio-dev"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How can I log exception tracebacks from an except block?",
+          "expected": "logging",
+          "retrieved": [
+            "contextlib",
+            "faulthandler",
+            "asyncio-task",
+            "wsgiref",
+            "unittest"
+          ],
+          "hit1": false,
+          "hit5": false
+        },
+        {
+          "question": "How do I discover and run Python unittest tests?",
+          "expected": "unittest",
+          "retrieved": [
+            "unittest",
+            "unittest.mock-examples",
+            "unittest.mock",
+            "test",
+            "doctest"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I use the assertRaises context manager?",
+          "expected": "unittest",
+          "retrieved": [
+            "unittest",
+            "contextlib",
+            "stdtypes",
+            "asyncio-task",
+            "sqlite3"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How can I perform binary search with bisect_left?",
+          "expected": "bisect",
+          "retrieved": [
+            "binary",
+            "bisect",
+            "unittest",
+            "codecs",
+            "stdtypes"
+          ],
+          "hit1": false,
+          "hit5": true
+        },
+        {
+          "question": "How do I maintain a sorted list with insort?",
+          "expected": "bisect",
+          "retrieved": [
+            "bisect",
+            "stdtypes",
+            "heapq",
+            "itertools",
+            "functions"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I parse a URL into components using urlsplit?",
+          "expected": "urllib.parse",
+          "retrieved": [
+            "urllib.parse",
+            "asyncio-stream",
+            "urllib.robotparser",
+            "urllib.request",
+            "urllib"
+          ],
+          "hit1": true,
+          "hit5": true
+        },
+        {
+          "question": "How do I encode query parameters for a URL using urlencode?",
+          "expected": "urllib.parse",
+          "retrieved": [
+            "urllib.parse",
+            "urllib.request",
+            "asyncio-stream",
+            "base64",
+            "sqlite3"
+          ],
+          "hit1": true,
+          "hit5": true
+        }
+      ]
+    }
+  }
+}
